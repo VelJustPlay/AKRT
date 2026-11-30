@@ -2181,3 +2181,49 @@ body.menu-open { overflow: hidden; }
     max-width: none;
   }
 }
+
+/* Klyro download: not public yet, so show a status instead of a dead link */
+.download-pending {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: auto;
+  max-width: 100%;
+  min-height: 54px;
+  margin-top: 12px;
+  padding: 0 22px;
+  border: 1px solid rgba(28, 20, 45, 0.14);
+  border-radius: 12px;
+  background: rgba(28, 20, 45, 0.04);
+  background-image: none;
+  box-shadow: none;
+  color: rgba(28, 20, 45, 0.55);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: default;
+}
+.pending-dot {
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--purple);
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.14);
+  animation: pending-pulse 2.4s ease-in-out infinite;
+}
+@keyframes pending-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.85); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pending-dot { animation: none; }
+}
+
+/* Klyro download: desktop links to the release, phones show it is unavailable */
+@media (max-width: 760px) {
+  .partner-content .download-link { display: none; }
+  .partner-content .download-pending { display: inline-flex; }
+}
