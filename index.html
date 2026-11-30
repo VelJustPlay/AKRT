@@ -3,48 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0e0e12">
   <meta name="description" content="Axion Klyro Racing is an independent Grand Touring Masters racing team.">
-  <link rel="icon" type="image/png" href="Axion-Logo.png">
-  <link rel="apple-touch-icon" href="Axion-Logo.png">
-  <title>Axion Klyro Racing | GTM Team</title>
+  <link rel="icon" type="image/webp" href="Axion-Logo.webp">
+  <link rel="apple-touch-icon" href="Axion-Logo.webp">
+  <title>Axion Klyro Racing | GT Team</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
   <header class="header">
     <a class="brand" href="index.html" aria-label="Axion Klyro Racing home">
-      <img src="Axion-Logo.png" alt="">
+      <img src="Axion-Logo.webp" alt="">
       <span><strong>AXION</strong><small>KLYRO RACING</small></span>
     </a>
     <button class="menu" type="button" aria-label="Toggle navigation" aria-expanded="false"><i></i><i></i><i></i></button>
     <nav class="nav" aria-label="Main navigation">
       <a href="#team">Team</a>
-      <a href="#racing">Racing</a>
+      <a href="#track">On track</a>
       <a href="#cars">Cars</a>
-      <a href="news.html">News</a>
       <a href="sponsors.html">Sponsors</a>
       <a class="discord" href="https://discord.gg/h8SE4H44T7" target="_blank" rel="noreferrer">Discord <span class="symbol-external" aria-hidden="true"></span></a>
+      <p class="nav-owner">Owned &amp; managed by <strong>VelJustPlay</strong></p>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="top">
+      <div class="hero-media" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 760px)" srcset="images/car-corvette-track.webp">
+          <img src="images/car-porsche.webp" alt="" fetchpriority="high">
+        </picture>
+      </div>
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> Independent GTM racing team</p>
+        <p class="eyebrow"><span></span> Independent racing team</p>
         <h1>Built for<br><em>the grid.</em></h1>
         <p class="intro">Axion Klyro Racing competes exclusively in Grand Touring Masters with commitment, racecraft and teamwork in every race.</p>
         <div class="actions">
           <a class="button button-primary" href="#join">Join the team <span class="symbol-arrow" aria-hidden="true"></span></a>
-          <a class="button button-ghost" href="#team">Discover the team</a>
+          <a class="button button-ghost" href="#track">The cars</a>
         </div>
       </div>
-      <img class="hero-logo" src="Axion-Logo.png" alt="Axion Klyro Racing logo">
+      <img class="hero-logo" src="Axion-Logo.webp" alt="Axion Klyro Racing emblem">
       <div class="hero-stats">
-        <div><strong>GTM</strong><small>Home series</small></div>
-        <div><strong>02</strong><small>Race victories</small></div>
-        <a href="#racing">Explore <span class="symbol-down" aria-hidden="true"></span></a>
+        <div><strong>02</strong><small>Race wins</small></div>
+        <a href="#track">Explore <span class="symbol-down" aria-hidden="true"></span></a>
       </div>
     </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Axion Klyro Racing <i></i> GT3 <i></i> LMH <i></i> 2 race wins <i></i> Purple livery <i></i> Clean racing <i></i></span>
+        <span>Axion Klyro Racing <i></i> GT3 <i></i> LMH <i></i> 2 race wins <i></i> Purple livery <i></i> Clean racing <i></i></span>
+      </div>
+    </div>
 
     <section class="announcement" id="racing">
       <div class="latest"><i></i> Latest result</div>
@@ -52,19 +67,18 @@
         <strong>Race 2. Victory secured.</strong>
         <p>VelJustPlay earned a second consecutive win, with Axion Klyro Racing leading the WDC and WCC.</p>
       </div>
-      <a class="win" href="news.html" aria-label="Read the latest news"><small>Latest news</small><strong class="symbol-arrow large" aria-hidden="true"></strong></a>
     </section>
 
     <section class="team-section" id="team">
-      <p class="eyebrow dark"><span></span> The team</p>
-      <h2>One team.<br><em>Every corner.</em></h2>
+      <p class="eyebrow dark" data-reveal><span></span> The team</p>
+      <h2 data-reveal>One team.<br><em>Every corner.</em></h2>
       <div class="team-grid">
-        <div class="team-copy">
-          <p><strong>Axion Klyro Racing is an independent GTM racing team competing across events and championships under one name.</strong></p>
+        <div class="team-copy" data-reveal>
+          <p><strong>Axion Klyro Racing is an independent racing team competing across events and championships under one name.</strong></p>
           <p>We are not a league. We race together, support each other and build a reliable lineup focused on clean racing, consistency and strategy.</p>
         </div>
         <div class="values">
-          <article><small>01</small><h3>Sprint & endurance</h3><p>Ready for every format, from short battles to long-distance strategy.</p></article>
+          <article><small>01</small><h3>Sprint &amp; endurance</h3><p>Ready for every format, from short battles to long-distance strategy.</p></article>
           <article><small>02</small><h3>One team mindset</h3><p>Communication, trust and support throughout every session and event.</p></article>
           <article><small>03</small><h3>Clean competition</h3><p>Strong racecraft, good sportsmanship and respect on and off the track.</p></article>
           <article><small>04</small><h3>Always improving</h3><p>A committed lineup built around preparation and progress.</p></article>
@@ -72,10 +86,47 @@
       </div>
     </section>
 
+    <section class="track-section" id="track">
+      <div class="track-head">
+        <div>
+          <p class="eyebrow" data-reveal><span></span> On track</p>
+          <h2 data-reveal>Livery.<br><em>Speed.</em></h2>
+        </div>
+        <p class="track-intro" data-reveal>The Axion Klyro Racing GT3 fleet in the purple livery — Porsche, BMW, Lexus, Corvette and Lamborghini, ready for the grid.</p>
+      </div>
+
+      <div class="track-grid">
+        <figure class="track-card track-wide" data-reveal style="--d: 0ms">
+          <img src="images/car-lamborghini.webp" alt="Purple Axion Klyro Racing Lamborghini on the circuit" loading="lazy">
+          <figcaption><b>Lamborghini</b></figcaption>
+        </figure>
+        <figure class="track-card" data-reveal style="--d: 80ms">
+          <img src="images/car-porsche.webp" alt="Purple Axion Klyro Racing Porsche GT3 on track" loading="lazy">
+          <figcaption><b>Porsche</b></figcaption>
+        </figure>
+        <figure class="track-card" data-reveal style="--d: 160ms">
+          <img src="images/car-bmw.webp" alt="Purple Axion Klyro Racing BMW GT3 cornering" loading="lazy">
+          <figcaption><b>BMW</b></figcaption>
+        </figure>
+        <figure class="track-card" data-reveal style="--d: 240ms">
+          <img src="images/car-lexus.webp" alt="Purple Axion Klyro Racing Lexus GT3 on the kerb" loading="lazy">
+          <figcaption><b>Lexus</b></figcaption>
+        </figure>
+        <figure class="track-card" data-reveal style="--d: 320ms">
+          <img src="images/car-corvette.webp" alt="Purple Axion Klyro Racing Corvette GT3 leaving the pits" loading="lazy">
+          <figcaption><b>Corvette</b></figcaption>
+        </figure>
+        <figure class="track-card" data-reveal style="--d: 400ms">
+          <img src="images/car-corvette-track.webp" alt="Purple Axion Klyro Racing Corvette GT3 under floodlights" loading="lazy">
+          <figcaption><b>Corvette</b></figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="cars-section" id="cars">
-      <p class="eyebrow dark"><span></span> The machinery</p>
-      <h2>Supported<br><em>cars.</em></h2>
-      <p class="cars-intro">Axion Klyro Racing runs two Grand Touring Masters classes. If your car is on this list, we can put you on the grid.</p>
+      <p class="eyebrow dark" data-reveal><span></span> The machinery</p>
+      <h2 data-reveal>Supported<br><em>cars.</em></h2>
+      <p class="cars-intro" data-reveal>Axion Klyro Racing runs two Grand Touring Masters classes. If your car is on this list, we can put you on the grid.</p>
       <div class="cars-grid">
         <article class="car-class">
           <div class="car-class-head">
@@ -107,7 +158,7 @@
     </section>
 
     <section class="join-section" id="join">
-      <p class="eyebrow"><span></span> Looking for drivers & sponsors</p>
+      <p class="eyebrow"><span></span> Looking for drivers &amp; sponsors</p>
       <h2>Ready to join<br>the grid?</h2>
       <div class="join-grid">
         <article>
@@ -118,7 +169,7 @@
             <li>Good racecraft and consistency</li>
             <li>Clean racing and sportsmanship</li>
             <li>Team-oriented communication</li>
-            <li>Passion for GTM racing</li>
+            <li>Passion for GT racing</li>
           </ul>
           <a href="https://discord.gg/h8SE4H44T7" target="_blank" rel="noreferrer">Apply on Discord <span class="symbol-external" aria-hidden="true"></span></a>
         </article>
@@ -133,9 +184,9 @@
   </main>
 
   <footer>
-    <a class="brand" href="index.html"><img src="Axion-Logo.png" alt=""><span><strong>AXION</strong><small>KLYRO RACING</small></span></a>
-    <p>Independent GTM racing team</p>
-    <div><a href="https://discord.gg/h8SE4H44T7" target="_blank" rel="noreferrer">Discord <span class="symbol-external" aria-hidden="true"></span></a><a href="news.html">News <span class="symbol-arrow" aria-hidden="true"></span></a></div>
+    <a class="brand" href="index.html"><img src="Axion-Logo.webp" alt=""><span><strong>AXION</strong><small>KLYRO RACING</small></span></a>
+    <p>Independent racing team</p>
+    <div><a href="https://discord.gg/h8SE4H44T7" target="_blank" rel="noreferrer">Discord <span class="symbol-external" aria-hidden="true"></span></a><a href="#cars">Cars <span class="symbol-arrow" aria-hidden="true"></span></a></div>
   </footer>
   <script src="script.js"></script>
 </body>
