@@ -2151,3 +2151,33 @@ body.menu-open { overflow: hidden; }
     line-height: 1;
   }
 }
+
+/* Klyro sponsor card: centred layout on phones */
+@media (max-width: 760px) {
+  .partner-card { text-align: center; }
+  .partner-logo { min-height: 180px; }
+  .partner-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 28px 22px 32px;
+  }
+  .partner-content small { display: block; }
+  .partner-content h3 { margin: 10px 0 12px; }
+  .partner-content p { margin: 0 auto; max-width: 46ch; }
+  .partner-content .download-button {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 320px;
+    justify-content: center;
+    gap: 12px;
+  }
+}
+
+/* Klyro card must sit inside its 20px side margins on phones */
+@media (max-width: 760px) {
+  .partner-card {
+    width: auto;
+    max-width: none;
+  }
+}
